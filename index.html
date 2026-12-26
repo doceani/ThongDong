@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>body{margin:0}</style>
+</head>
+<body>
+<title>Thong Dong</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:wght@400;600&family=Dancing+Script:wght@700&family=JetBrains+Mono:wght@500&display=swap">
+<style>
+:root{color-scheme:dark;--bg:#06191d;--deep:#04090b;--surface:#0c272c;--line:#1d4248;--ink:#fff4e3;--muted:#a9c4bf;--sun:#ffc65c;--coral:#ff6b57;--sea:#35cdb7;--on:#2a1200;
+--d:"Anton","Be Vietnam Pro",Impact,sans-serif;--sc:"Dancing Script",cursive;--f:"Be Vietnam Pro",system-ui,sans-serif;--m:"JetBrains Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 var(--f)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--deep);z-index:30}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:1.3;letter-spacing:.02em;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sea);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1100px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px));width:100%}
+.tc{font:500 .74rem var(--m);letter-spacing:.14em;text-transform:uppercase;color:var(--sea)}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--deep)}
+.nav .wrap{display:flex;align-items:center;gap:1rem;height:56px}
+.brand{font:700 1.4rem var(--sc);color:var(--sun);text-decoration:none;white-space:nowrap}
+.links{display:flex;margin-left:auto;gap:2px;overflow-x:auto;min-width:0;scrollbar-width:none}
+.links a{font-size:.82rem;color:var(--muted);text-decoration:none;white-space:nowrap;padding:.25rem .65rem;border-radius:99px}
+.links a b{font:500 .7rem var(--m);color:var(--sun);margin-right:.35rem}
+.links a[aria-current="true"]{background:var(--surface);color:var(--ink)}
+.ch{overflow-x:clip;min-height:calc(100vh - 56px);display:flex;flex-direction:column;justify-content:center;padding-block:4rem}
+.ch .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem}
+.head{text-align:center;display:grid;gap:.4rem;justify-items:center}
+.head h2{font-size:clamp(2.2rem,6vw,4rem);text-transform:uppercase}
+.next{justify-self:center;text-decoration:none;font-size:.9rem;color:var(--muted);border:1px solid var(--line);border-radius:99px;padding:.45rem 1.3rem}
+.next:hover{border-color:var(--sun);color:var(--ink)}
+
+#xem{background:linear-gradient(180deg,#1b1038,#3a1c4a 28%,#a8385a 60%,#ff6b57 76%,#ffa24c 86%,var(--bg));text-align:center;position:relative;overflow:hidden;padding-block:2rem 3rem}
+#xem .wrap{position:relative;z-index:1;gap:1.2rem}
+#xem h1{font-size:clamp(3.2rem,11vw,7rem);line-height:1.2;text-transform:uppercase}
+.tag{font:700 clamp(1.4rem,4vw,2rem) var(--sc);color:#ffe3a3}
+.palm{position:absolute;bottom:-10px;width:clamp(90px,17vw,230px);fill:var(--deep);pointer-events:none}
+.palm.l{left:-3%}.palm.r{right:-3%;transform:scaleX(-1)}
+.screen{width:100%;max-width:min(880px,calc((100vh - 330px)*16/9));min-width:min(100%,320px);margin:0 auto;background:var(--deep);padding:10px;border-radius:10px;box-shadow:0 30px 70px rgba(4,9,11,.6)}
+#film{display:block;width:100%;aspect-ratio:16/9;border:0;background:#000}
+.route{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:.6rem;font-weight:600}
+.route i{width:clamp(20px,6vw,70px);border-top:2px dashed var(--ink);opacity:.7}
+
+.word{text-align:center;display:grid;gap:.5rem}
+.word strong{font:400 clamp(3.5rem,13vw,8rem)/1.25 var(--d);color:var(--sun);text-transform:uppercase}
+.word em{color:var(--muted)}
+.word p{font-size:1.35rem;max-width:30ch;margin:0 auto}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:2.5rem}
+.three>div{border-top:2px solid var(--line);padding-top:1rem;min-width:0}
+.three h3{font-size:1.5rem;color:var(--sun);margin-bottom:.4rem}
+.three p{color:var(--muted)}
+
+.quote{font:700 clamp(2.1rem,6vw,4.4rem)/1.35 var(--sc);text-align:center}
+.quote span{color:var(--sun);white-space:nowrap}
+.song{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(1.5rem,5vw,4rem);align-items:center;background:var(--surface);border-radius:20px;padding:clamp(1.5rem,4vw,3rem)}
+.disc{width:clamp(150px,22vw,230px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--bg) 0 3%,var(--sun) 4% 18%,var(--coral) 19% 30%,transparent 31%),repeating-radial-gradient(circle,#04090b 0 3px,#1a2326 4px 5px);animation:spin 8s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.song h3{font-size:clamp(1.8rem,4vw,2.6rem)}
+.song ul{margin:1rem 0 0;padding:0;list-style:none;display:grid;gap:.8rem}
+.song li b{color:var(--sun);display:block}
+.song li{color:var(--muted);line-height:1.55}
+
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:2rem}
+.person{text-align:center;background:var(--surface);border-radius:20px;padding:2.5rem 1.5rem;min-width:0}
+.avatar{width:96px;height:96px;margin:0 auto 1rem;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,var(--sun),var(--coral));color:var(--on);font:400 2.4rem var(--d)}
+.person h3{font-size:1.8rem}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-top:1.2rem}
+.chips span{border:1px solid var(--line);border-radius:99px;padding:.3rem .9rem;font-size:.9rem}
+
+.line{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0;padding:0;list-style:none}
+.line li{position:relative;text-align:center;padding:3rem .8rem 0}
+.line li::before{content:"";position:absolute;top:10px;left:0;right:0;border-top:2px solid var(--line)}
+.line li::after{content:"";position:absolute;top:0;left:50%;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:var(--sun);box-shadow:0 0 0 6px var(--bg)}
+.line b{display:block;font:400 2.4rem/1.3 var(--d);color:var(--sun)}
+.line h3{font-size:1.2rem;margin-block:.3rem}
+.line p{color:var(--muted);font-size:.93rem}
+.kit{display:flex;justify-content:center;flex-wrap:wrap;gap:1rem 3rem;text-align:center}
+.kit div span{display:block}
+
+.story{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem;margin:0;padding:0;list-style:none}
+.story img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:10px;margin-bottom:.8rem}
+.story h3{font-size:1.3rem;color:var(--sun)}
+.story p{color:var(--muted);font-size:.93rem;line-height:1.6}
+
+.sub{text-align:center;font-size:clamp(1.6rem,4vw,2.4rem);text-transform:uppercase}
+.board{display:grid;grid-template-columns:190px minmax(0,1fr);gap:12px;scroll-margin-top:66px}
+.scrub{display:grid;grid-auto-rows:1fr;gap:4px;padding:4px;background:var(--deep);border-radius:10px}
+.seg{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;gap:.6rem;padding:.35rem .6rem;border-radius:6px;background:var(--surface);min-width:0;font-weight:600;font-size:.86rem;line-height:1.3}
+.seg small{font:500 .68rem var(--m);color:var(--muted)}
+.seg[aria-selected="true"]{background:linear-gradient(135deg,var(--sun),var(--coral));color:var(--on)}
+.seg[aria-selected="true"] small{color:var(--on)}
+.seg:focus-visible{outline:3px solid var(--sea)}
+.panel{background:var(--surface);border-radius:10px;padding:.9rem;display:grid;gap:.8rem;align-content:start;min-width:0}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem}
+.top h3{font-size:1.5rem}
+.btn{font:inherit;font-size:.84rem;cursor:pointer;background:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:.3rem .85rem}
+.btn.go{background:var(--sun);border-color:var(--sun);color:var(--on);font-weight:600}
+.panel img{display:block;width:100%;height:auto;max-height:max(220px,calc(100vh - 370px));aspect-ratio:16/9;object-fit:contain;background:var(--deep);border-radius:8px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:.8rem 1.5rem;font-size:.93rem;line-height:1.55}
+.cols h4{margin:0;font:500 .72rem var(--m);letter-spacing:.12em;text-transform:uppercase;color:var(--sea)}
+footer{text-align:center;color:var(--muted);font-size:.9rem;padding-block:3rem;border-top:1px solid var(--line)}
+footer .thanks{font:700 2.4rem var(--sc);color:var(--sun)}
+@media(max-width:800px){.story{grid-template-columns:repeat(2,minmax(0,1fr))}.line{grid-template-columns:minmax(0,1fr);gap:2rem}.line li::before{display:none}.song{grid-template-columns:minmax(0,1fr);justify-items:center}}
+@media(max-width:700px){.board{grid-template-columns:minmax(0,1fr)}.scrub{grid-template-columns:repeat(5,minmax(0,1fr))}.seg{flex-direction:column;justify-content:center;gap:0;text-align:center;font-size:.68rem;padding:.3rem .2rem}}
+@media(max-width:480px){.story{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.disc{animation:none}}
+</style>
+<header class="nav"><div class="wrap"><a class="brand" href="#xem">Thong Dong</a><nav class="links" aria-label="Trình tự thuyết trình"><a href="#xem"><b>1</b>Phim</a><a href="#ten"><b>2</b>Tên phim</a><a href="#thong-diep"><b>3</b>Thông điệp</a><a href="#vai-tro"><b>4</b>Vai trò</a><a href="#quy-trinh"><b>5</b>Quy trình</a><a href="#noi-dung"><b>6</b>Nội dung</a></nav></div></header>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="palm" viewBox="0 0 200 320"><path d="M38 320C52 236 66 162 100 92L112 98C84 168 76 240 74 320Z"/><path d="M106 94C78 50 38 46 4 74C44 68 74 80 106 94ZM106 94C68 82 34 104 18 144C50 114 76 104 106 94ZM106 94C96 52 110 22 144 4C128 36 122 62 106 94ZM106 94C132 52 168 46 198 66C162 66 136 80 106 94ZM106 94C144 84 178 108 188 148C164 116 138 106 106 94ZM106 94C128 112 138 142 132 178C124 142 118 118 106 94Z"/></symbol></svg>
+<main>
+<section class="ch" id="xem">
+  <svg class="palm l" viewBox="0 0 200 320" aria-hidden="true"><use href="#palm"/></svg><svg class="palm r" viewBox="0 0 200 320" aria-hidden="true"><use href="#palm"/></svg>
+  <div class="wrap">
+    <div><h1>Thong Dong</h1><p class="tag">Thích thì đi, muốn thì đến.</p></div>
+    <div class="screen"><iframe id="film" src="https://www.youtube.com/embed/JfBEJQ18hH8?rel=0" title="Phim ngắn Thong Dong" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+    <div class="route"><span>Cần Thơ</span><i></i><span>Vũng Tàu</span></div>
+    <a class="next" href="#ten">Vì sao là Thong Dong? ↓</a>
+  </div>
+</section>
+
+<section class="ch" id="ten"><div class="wrap">
+  <div class="head"><span class="tc">02 · Tên phim</span><h2>Vì sao là Thong Dong</h2></div>
+  <div class="word"><strong>Thong dong</strong><em>(tính từ)</em><p>Thư thả, không vội vã, không bị điều gì thúc ép.</p></div>
+  <div class="three">
+    <div><h3>Đúng cách đã đi</h3><p>Không lịch trình, không điểm hẹn. Một câu rủ là xách xe đi.</p></div>
+    <div><h3>Đối lập lúc đầu phim</h3><p>Mở phim là bế tắc trong phòng tối. Thong dong là thứ nhân vật đi tìm.</p></div>
+    <div><h3>Ngắn mà gợi</h3><p>Hai tiếng nhẹ, dễ nhớ, đọc lên đã thấy chậm lại.</p></div>
+  </div>
+  <a class="next" href="#thong-diep">Thông điệp ↓</a>
+</div></section>
+
+<section class="ch" id="thong-diep"><div class="wrap">
+  <div class="head"><span class="tc">03 · Thông điệp</span><h2>Điều muốn nói</h2></div>
+  <p class="quote">Tuổi trẻ <span>không cần lý do</span>,<br>thích thì cùng đi.</p>
+  <div class="song">
+    <div class="disc" aria-hidden="true"></div>
+    <div><span class="tc">Bài hát chủ đề</span><h3>Could You Be Loved</h3><p>Bob Marley &amp; The Wailers</p>
+      <ul>
+        <li><b>Nhịp reggae</b>Nhún nhảy mà không gấp, giống nhịp xe chạy đường dài.</li>
+        <li><b>Màu âm thanh</b>Tươi và ấm, hợp với nắng và biển Vũng Tàu.</li>
+        <li><b>Cảm xúc</b>Kéo phim từ sự im ắng, bí bách sang phóng khoáng ngay khi bắt đầu đi.</li>
+      </ul>
+    </div>
+  </div>
+  <a class="next" href="#vai-tro">Ai làm gì ↓</a>
+</div></section>
+
+<section class="ch" id="vai-tro"><div class="wrap">
+  <div class="head"><span class="tc">04 · Vai trò</span><h2>Hai người, một chuyến đi</h2></div>
+  <div class="duo">
+    <div class="person"><div class="avatar" aria-hidden="true">P</div><h3>Trần Tấn Phát</h3><span class="tc">Hình ảnh và dựng</span><div class="chips"><span>Đạo diễn</span><span>Kịch bản</span><span>D.O.P</span><span>Quay phim</span><span>Dựng phim</span></div></div>
+    <div class="person"><div class="avatar" aria-hidden="true">A</div><h3>Phạm Hoài An</h3><span class="tc">Kịch bản và âm nhạc</span><div class="chips"><span>Đồng biên kịch</span><span>Diễn viên</span><span>Quay phim</span><span>Chọn nhạc</span><span>Góp ý, sửa lỗi</span></div></div>
+  </div>
+  <a class="next" href="#quy-trinh">Đã làm thế nào ↓</a>
+</div></section>
+
+<section class="ch" id="quy-trinh"><div class="wrap">
+  <div class="head"><span class="tc">05 · Quy trình</span><h2>Từ ý tưởng đến phim</h2></div>
+  <ol class="line">
+    <li><b>19/12</b><h3>Ý tưởng</h3><p>Lập ý tưởng chuyến đi Vũng Tàu và các trường đoạn quay.</p></li>
+    <li><b>20/12</b><h3>Vũng Tàu</h3><p>Đến Vũng Tàu ghi hình.</p></li>
+    <li><b>24/12</b><h3>Nhà Phát</h3><p>Ghi hình các cảnh trong nhà.</p></li>
+    <li><b>25/12</b><h3>Hoàn thiện</h3><p>Góp ý, sửa lỗi, dựng và ghép nhạc.</p></li>
+  </ol>
+  <div class="kit"><div><span class="tc">Máy quay</span>iPhone 14 Pro</div><div><span class="tc">Phần mềm</span>Adobe Premiere Pro</div><div><span class="tc">Môn học</span>Biên tập audio và video</div><div><span class="tc">Giảng viên</span>ThS. Nguyễn Việt Nga</div></div>
+  <a class="next" href="#noi-dung">Nội dung phim ↓</a>
+</div></section>
+
+<section class="ch" id="noi-dung"><div class="wrap">
+  <div class="head"><span class="tc">06 · Nội dung chính</span><h2>Phim kể chuyện gì</h2></div>
+  <ol class="story">
+    <li><img src="frames/f1.jpg" alt="Nhân vật ôm trán trước màn hình"><h3>Kẹt</h3><p>Nhân vật ngồi trong phòng tối, bí ý tưởng cho kịch bản phim ngắn.</p></li>
+    <li><img src="frames/f2.jpg" alt="Bạn đứng ở cửa rủ đi chơi"><h3>Rủ</h3><p>"Đi Vũng Tàu không cu?" Không bàn kế hoạch, hai đứa lên xe.</p></li>
+    <li><img src="frames/f6.jpg" alt="Hai người dừng xe trước biển"><h3>Đi</h3><p>Qua thành phố đến Vũng Tàu: núi, kính râm, biển, bờ kè đầy nắng.</p></li>
+    <li><img src="frames/f9.jpg" alt="Ngồi trên xe chuẩn bị về"><h3>Về</h3><p>Lên xe về nhà. Chuyến đi khép lại, và chính nó đã thành câu chuyện.</p></li>
+  </ol>
+  <h3 class="sub">Đi sâu vào từng cảnh</h3>
+  <div class="board" id="board"><div class="scrub" id="scrub" role="tablist" aria-label="Các cảnh"></div><article class="panel" id="panel" aria-live="polite"></article></div>
+</div></section>
+</main>
+<footer><div class="wrap"><p class="thanks">Cảm ơn cô và các bạn</p><p>Thong Dong, a short film by Tan Phat &amp; Hoai An. Nhạc: Could You Be Loved, Bob Marley &amp; The Wailers.</p></div></footer>
+<script>
+const SEG = [
+    { s: 0, title: "Bế tắc", camera: "Mở bằng khung tĩnh trên gương mặt, cắt sang cận màn hình đang gõ tên kịch bản, rồi để hình chìm vào tối. Người xem đi từ cảm xúc, đến nguyên nhân, rồi đến khoảng lặng trước khi phim bừng màu.", layout: "Gương mặt lệch phải, phần lớn khung là khoảng đen. Bàn tay tạo đường chéo dẫn mắt vào mặt, mép laptop chặn dưới đáy.", meaning: "Khoảng đen như bức tường vây quanh người đang bí ý tưởng. Đen trắng là thế giới chưa có chuyến đi." },
+    { s: 16, title: "Lời rủ", camera: "Cảnh người rủ ở cửa cắt sang người được rủ đang ngồi laptop, theo lối đối thoại qua lại. Ngay sau đó cắt thẳng ra đường bằng máy cầm tay, bỏ hết phần chuẩn bị.", layout: "Khung cửa tạo khung trong khung. Cánh tay vươn sang công tắc thành đường chéo, phụ đề đặt giữa phía dưới.", meaning: "Cú cắt thẳng từ phòng ra đường chính là tinh thần rủ cái đi liền: hỏi xong đã thấy đang đi." },
+    { s: 26, title: "Thong Dong", camera: "Quay từ xe đang chạy để thành phố trôi ngang, rồi ngước máy lên các toà nhà. Cuối đoạn nhân vật đi ngang đường vắng và tiến sát ống kính.", layout: "Góc thấp, các toà nhà hội tụ lên trên, mặt trời nằm giữa. Thẻ chữ đặt góc dưới trái.", meaning: "Giữa thành phố cao và chật, phim nói ra điều mình tìm: thích thì đi, muốn thì đến. Bước lại gần máy như mời người xem đi cùng." },
+    { s: 45, title: "Vũng Tàu", camera: "Lia máy theo xe đang chạy, giữ chữ Vũng Tàu nguyên chỗ khi chuyển sang mặt biển tĩnh, rồi đến núi.", layout: "Trời chiếm khoảng hai phần ba, biển một phần ba. Chữ ở chính giữa, con tàu và khối tối phía trước tạo chiều sâu.", meaning: "Chữ làm cây cầu nối đường đi với nơi đến. Nhịp từ động sang tĩnh cho cảm giác cuối cùng cũng được thở." },
+    { s: 53, title: "Kính râm", camera: "Cận cảnh vào gương chiếu hậu, để động tác ngước nhìn và chỉnh kính là chuyển động chính trong khung.", layout: "Gương là khung trong khung, đặt hơi lệch phải. Nền đường mờ làm gương mặt nổi lên, chữ ở góc dưới trái.", meaning: "Chút hài hước của tuổi trẻ: thiếu ngủ vẫn đi. Chiếc gương gợi ý nhìn lại chính mình trên đường." },
+    { s: 59, title: "Biển", camera: "Chuỗi cảnh đổi góc liên tục: ngược sáng từ phía sau, góc thấp, qua vai khi đang chạy xe, cáp treo, rồi ngồi ngắm biển. Một bạn đi ngang sát máy để khép đoạn.", layout: "Hai người hai bên, xe máy ở giữa tạo thế cân bằng. Ngược sáng biến người thành mảng tối trên nền biển.", meaning: "Con người nhỏ lại trước biển. Không thấy rõ mặt nên ai xem cũng có thể đặt mình vào đó." },
+    { s: 83, title: "Uncut footage", camera: "Đặt máy đứng yên một chỗ, quay liền gần 30 giây. Hai bạn tự đi vào khung, đi xa ra biển rồi chạy ngược về phía máy.", layout: "Tán dừa đóng góc trên trái, bức tường chéo dẫn mắt vào hai người. Vệt nắng trên nước kéo mắt lên chân trời.", meaning: "Máy không can thiệp, chỉ chứng kiến. Đây là lúc phim chậm nhất, để khoảnh khắc tự kể chuyện." },
+    { s: 112, at: 112, title: "Lăng kính", camera: "Đi từ cảnh rộng tượng Chúa, đường phố, biển qua tán cây, đến bạn đứng bên xe. Sau đó tròng kính tím phủ kín ống kính rồi lộ ra chiếc kính trên tay, dùng làm cảnh chuyển.", layout: "Kính ở giữa khung, bàn tay đi vào từ phải. Chân trời thấp để khối kính tối nổi trên nền trời.", meaning: "Cùng một nơi nhưng nhìn qua lăng kính tuổi trẻ thì màu sắc khác đi. Lớp màu tím như khép lại phần dạo chơi." },
+    { s: 133, title: "Về nhà", camera: "Máy giữ nét vào người bạn, theo từ lúc đi trên vỉa hè, bước xuống xe, đội mũ. Xe chạy qua khỏi khung, máy ở lại với biển rồi tối dần.", layout: "Nhân vật ở một phần ba bên trái. Lan can và vỉa hè dẫn mắt ra xa bên phải, chừa nhiều khoảng trời.", meaning: "Người đi rồi, biển vẫn ở đó. Chuyến đi kết thúc nhưng nơi ấy và kỷ niệm còn lại. Đây là lời chào không cần thoại." },
+    { s: 158, at: 164, title: "Credit", camera: "Cho tên phim đứng một mình trên nền đen, rồi mở thêm khung hậu trường bên cạnh.", layout: "Chia hai nửa: tên phim bên trái, khung hậu trường bên phải trên nền làm mờ.", meaning: "Hậu trường là phần thật nhất của tình bạn: phim hết nhưng tiếng cười phía sau vẫn còn." }
+];
+const $ = (id) => document.getElementById(id);
+const mmss = (t) => String(Math.floor(t/60)).padStart(2,"0") + ":" + String(t%60).padStart(2,"0");
+let cur = 0;
+$("scrub").innerHTML = SEG.map((g,i) => `<button class="seg" role="tab" data-i="${i}"><small>${mmss(g.s)}</small><span>${g.title}</span></button>`).join("");
+function show(i){
+  cur = (i + SEG.length) % SEG.length;
+  const g = SEG[cur], t = g.at ?? g.s;
+  document.querySelectorAll(".seg").forEach((b,k) => b.setAttribute("aria-selected", k === cur));
+  $("panel").innerHTML = `<div class="top"><h3>${g.title}</h3><div><button class="btn" id="prev" aria-label="Cảnh trước">←</button> <button class="btn" id="next" aria-label="Cảnh sau">→</button> <button class="btn go" id="watch">▶ ${mmss(t)}</button></div></div>
+  <img src="frames/f${cur+1}.jpg" alt="Khung hình: ${g.title}">
+  <div class="cols"><div><h4>Cách quay</h4><p>${g.camera}</p></div><div><h4>Bố cục</h4><p>${g.layout}</p></div><div><h4>Ý nghĩa</h4><p>${g.meaning}</p></div></div>`;
+  $("prev").onclick = () => show(cur-1);
+  $("next").onclick = () => show(cur+1);
+  $("watch").onclick = () => play(t);
+}
+$("scrub").addEventListener("click", (e) => { const b = e.target.closest(".seg"); if (b) show(+b.dataset.i); });
+$("board").addEventListener("keydown", (e) => { const d = {ArrowRight:1, ArrowDown:1, ArrowLeft:-1, ArrowUp:-1}[e.key]; if (d) { e.preventDefault(); show(cur+d); document.querySelectorAll(".seg")[cur].focus(); } });
+show(0);
+
+/* PageDown / PageUp (bút trình chiếu) nhảy giữa 6 phần */
+const chs = [...document.querySelectorAll(".ch")];
+const now = () => chs.reduce((a,c,i) => c.getBoundingClientRect().top <= innerHeight/2 ? i : a, 0);
+addEventListener("keydown", (e) => {
+  const d = {PageDown:1, PageUp:-1}[e.key];
+  if (!d) return;
+  e.preventDefault();
+  chs[Math.max(0, Math.min(chs.length-1, now()+d))].scrollIntoView();
+});
+function mark(){ const n = now(); document.querySelectorAll(".links a").forEach((a,i) => a.setAttribute("aria-current", i === n)); }
+addEventListener("scroll", mark, {passive:true}); mark();
+
+/* hiệu ứng khi cuộn: nội dung luôn hiện sẵn, chỉ chạy animation lúc vào màn hình */
+if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  const kinds = [
+    [".head, .quote, .sub, .kit, footer .wrap", [{opacity:0, transform:"translateY(48px)"}, {opacity:1, transform:"none"}]],
+    [".word", [{opacity:0, transform:"scale(.82)", filter:"blur(8px)"}, {opacity:1, transform:"none", filter:"blur(0)"}]],
+    [".three > div, .line li, .story li", [{opacity:0, transform:"translateY(60px)"}, {opacity:1, transform:"none"}]],
+    [".person:first-child", [{opacity:0, transform:"translateX(-70px)"}, {opacity:1, transform:"none"}]],
+    [".person:last-child", [{opacity:0, transform:"translateX(70px)"}, {opacity:1, transform:"none"}]],
+    [".song, .board", [{opacity:0, transform:"translateY(70px) scale(.96)"}, {opacity:1, transform:"none"}]]
+  ];
+  const frames = new Map();
+  const io = new IntersectionObserver((list) => list.forEach((en) => {
+    const el = en.target;
+    if (!en.isIntersecting) return;
+    const i = [...el.parentElement.children].indexOf(el);
+    const delay = el.matches(".three > div, .line li, .story li") ? i * 160 : 0;
+    el.animate(frames.get(el), {duration:850, delay, easing:"cubic-bezier(.2,.7,.2,1)", fill:"backwards"});
+    io.unobserve(el);
+  }), {threshold:0.12});
+  kinds.forEach(([sel, kf]) => document.querySelectorAll(sel).forEach((el) => { frames.set(el, kf); io.observe(el); }));
+  /* hàng dừa và chữ đầu trang trôi nhẹ khi cuộn */
+  addEventListener("scroll", () => {
+    const y = Math.min(scrollY, innerHeight);
+    document.querySelectorAll(".palm").forEach((p) => p.style.translate = `0 ${y * 0.18}px`);
+    document.querySelector("#xem h1").style.translate = `0 ${y * 0.25}px`;
+    document.querySelector("#xem h1").style.opacity = 1 - y / innerHeight;
+  }, {passive:true});
+}
+function play(t){ $("xem").scrollIntoView(); $("film").src = `https://www.youtube.com/embed/JfBEJQ18hH8?rel=0&autoplay=1&start=${t}`; }
+</script>
+</body>
+</html>
